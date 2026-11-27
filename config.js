@@ -1,2 +1,2 @@
 // Tampal pautan aplikasi web Google yang berakhir dengan /exec di antara tanda petik.
-window.DRIVE_URL = "https://drive.google.com/drive/folders/1KVRvpDbgsQdbca68caKm2t-2jyE10zFe?usp=drive_link/exec";
+window.DRIVE_URL = "https://script.google.com/macros/s/AKfycbzwILr46xIByAzgoK6IuOgQYnt2sc-9Ifv8oITEHSNe0H16PmLj1ZUNubt2T1rgb5al/exec";
